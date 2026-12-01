@@ -164,7 +164,7 @@ static NSArray *mixPhrase(NSDictionary *s,NSArray *passes,BOOL stems,BOOL (^canc
 }
 
 static NSUserDefaults *takeDefaults(){
-    static NSUserDefaults *prefs;static dispatch_once_t once;dispatch_once(&once,^{prefs=[[NSUserDefaults alloc] initWithSuiteName:@"music.scottrogers.recast.takes"];});return prefs;
+    static NSUserDefaults *prefs;static dispatch_once_t once;dispatch_once(&once,^{prefs=[[NSUserDefaults alloc] initWithSuiteName:@"music.phosphorstudios.recast.takes"];});return prefs;
 }
 NSArray<NSString *> *RCSavedTakePaths(void){return [takeDefaults() stringArrayForKey:@"folders"]?:@[];}
 void RCRememberTake(NSString *path){
@@ -190,7 +190,7 @@ void RCRememberTake(NSString *path){
 - (instancetype)initWithShared:(std::shared_ptr<RCShared>)shared {
     if((self=[super init])) {
         _shared=std::move(shared);
-        _work=dispatch_queue_create("music.scottrogers.recast.prepare",DISPATCH_QUEUE_SERIAL);
+        _work=dispatch_queue_create("music.phosphorstudios.recast.prepare",DISPATCH_QUEUE_SERIAL);
         _model=runtime();
         _history=[NSMutableArray array];
         _phrase=[[_model[@"initial"] callWithArguments:@[kit()]] toDictionary];

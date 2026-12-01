@@ -4,7 +4,7 @@ Recast is a stereo phrase sampler and step sequencer. This development build run
 
 ## Play it
 
-Copy `Recast.component` to `~/Library/Audio/Plug-Ins/Components/` with Logic closed. In Logic, add a software instrument track and choose **AU Instruments → Scott Rogers → Recast → Stereo**. Start Logic’s transport. The six starter sounds are included. Click **New phrase** to generate another groove or **Vary** to develop it. Click a lane name to work on that sound. **Preview** auditions with the transport stopped. **Free clock** lets you set an independent BPM.
+Copy `Recast.component` to `~/Library/Audio/Plug-Ins/Components/` with Logic closed. In Logic, add a software instrument track and choose **AU Instruments → Phosphor Studios → Recast → Stereo**. Start Logic’s transport. The six starter sounds are included. Click **New phrase** to generate another groove or **Vary** to develop it. Click a lane name to work on that sound. **Preview** auditions with the transport stopped. **Free clock** lets you set an independent BPM.
 
 **Open phrase** reads a Recast phrase JSON. **Save as** writes editable phrase settings and references to the original audio files. Keep custom recordings accessible to reopen them. **Export take** captures the current pass when you click, then asks for a new destination folder. It writes a stereo 44.1 kHz, 16-bit loop, a matching stem per lane, a MIDI file and the phrase JSON. Drag the exported audio or MIDI into Logic. The MIDI notes correspond to the lanes. For exact reproduction of sample cuts, reverse playback and fades, use the WAV files.
 

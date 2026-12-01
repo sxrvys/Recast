@@ -1,5 +1,9 @@
 # Release notes
 
+## Recast 2.0.1 — December 1, 2026
+
+Logic lists the instrument under **AU Instruments → Phosphor Studios → Recast**. Both packages use the studio credit. AU component 0.1.1 keeps the existing instrument type, subtype and manufacturer codes for saved projects.
+
 ## Recast 2.0.0 — December 1, 2026
 
 This release pairs the Recast Audio Unit for Logic (component 0.1.0) with Recast Next for Max for Live (device 0.8.0-preview, build 78a36c2f1b).

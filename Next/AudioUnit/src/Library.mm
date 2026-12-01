@@ -89,7 +89,7 @@ static BOOL hasRule(NSString *path,NSString *rules) {
     NSDictionary *next=readObject([music stringByAppendingPathComponent:@"Recast/Library.json"]);
     for(id prefs in @[legacy,next])
         for(NSDictionary *p in prefs[@"palettes"])[self merge:p[@"name"] roots:p[@"roots"] include:p[@"include"] exclude:p[@"exclude"]];
-    NSDictionary *user=[NSUserDefaults.standardUserDefaults persistentDomainForName:@"music.scottrogers.recast.palettes"]?:@{};
+    NSDictionary *user=[NSUserDefaults.standardUserDefaults persistentDomainForName:@"music.phosphorstudios.recast.palettes"]?:@{};
     for(NSString *name in user)[self merge:name roots:user[name] include:nil exclude:nil];
     for(NSString *name in [_palettes.allKeys copy])[self merge:@"All" roots:_palettes[name][@"roots"] include:nil exclude:nil];
     [self merge:@"All" roots:next[@"roots"] include:nil exclude:nil];
@@ -142,7 +142,7 @@ static BOOL hasRule(NSString *path,NSString *rules) {
         if(a!=NSModalResponseOK)return;
         NSString *path=p.URL.path,*name=p.URL.lastPathComponent;
         if([@[@"All",@"Starter kit"] containsObject:name])name=[name stringByAppendingString:@" folder"];
-        NSString *domain=@"music.scottrogers.recast.palettes";
+        NSString *domain=@"music.phosphorstudios.recast.palettes";
         NSMutableDictionary *d=[([NSUserDefaults.standardUserDefaults persistentDomainForName:domain]?:@{}) mutableCopy];
         NSMutableOrderedSet *roots=[NSMutableOrderedSet orderedSetWithArray:d[name]?:@[]];[roots addObject:path];d[name]=roots.array;
         [NSUserDefaults.standardUserDefaults setPersistentDomain:d forName:domain];

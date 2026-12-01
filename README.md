@@ -6,7 +6,7 @@ Recast is a phrase sampler and step sequencer for Logic Pro and Ableton Live. Bu
 
 | Host | Download | Installation |
 | --- | --- | --- |
-| Logic Pro on macOS 14 or newer | [Recast Audio Unit for macOS](https://github.com/sxrvys/Recast/releases/latest/download/Recast-Logic-macOS.dmg) | Quit Logic. Open the signed, notarized disk image. In Finder press **Shift–Command–G**, enter `~/Library/Audio/Plug-Ins/Components/`, and copy **Recast.component** there. Create the Components folder if necessary. Reopen Logic and add a software instrument track. Choose **AU Instruments → Scott Rogers → Recast → Stereo**. |
+| Logic Pro on macOS 14 or newer | [Recast Audio Unit for macOS](https://github.com/sxrvys/Recast/releases/latest/download/Recast-Logic-macOS.dmg) | Quit Logic. Open the signed, notarized disk image. In Finder press **Shift–Command–G**, enter `~/Library/Audio/Plug-Ins/Components/`, and copy **Recast.component** there. Create the Components folder if necessary. Reopen Logic and add a software instrument track. Choose **AU Instruments → Phosphor Studios → Recast → Stereo**. |
 | Ableton Live with Max for Live and Max 9 | [Recast Next for Max for Live](https://github.com/sxrvys/Recast/releases/latest/download/Recast-Max-for-Live.zip) | Unzip the download. Copy the entire **Recast Next** folder into your Live User Library. Keep the scripts, patch and Starter Kit together. Drag **Recast Next.amxd** onto a MIDI track and click **Open sequencer**. |
 
 The AU contains Apple silicon and Intel binaries. Logic playback was tested on Apple silicon. Intel hardware testing is still open. The Live device uses V8 and Node for Max. PCM WAV is a good first choice for your library. The Live version can decode additional formats when FFmpeg is available.

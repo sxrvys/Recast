@@ -461,11 +461,11 @@ static void text(NSString *s,NSRect r,CGFloat size,NSColor *t,BOOL bold) {
     [p beginSheetModalForWindow:self.window completionHandler:^(NSModalResponse a){if(a==NSModalResponseOK)[self send:@"export" extras:@{@"path":p.URL.path}];else [self send:@"cancelExport" extras:nil];}];
 }
 @end
-@interface ScottRecastViewFactory : NSObject<AUCocoaUIBase> @end
-@implementation ScottRecastViewFactory
+@interface PhosphorRecastViewFactory : NSObject<AUCocoaUIBase> @end
+@implementation PhosphorRecastViewFactory
 - (unsigned)interfaceVersion{return 0;}
 - (NSString*)description{return @"Recast";}
 - (NSView*)uiViewForAudioUnit:(AudioUnit)unit withSize:(NSSize)size{return [[RCPanel alloc] initWithUnit:unit];}
 @end
-Class RCViewFactoryClass(void){return ScottRecastViewFactory.class;}
+Class RCViewFactoryClass(void){return PhosphorRecastViewFactory.class;}
 

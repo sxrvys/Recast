@@ -56,11 +56,11 @@ analysis.append("""function dealPads(options, files) {
 function analyseMaterials(items) { return rcModules['./cut-analysis.js'].listen(items,cancelled).then(materialsDone,padsFailed); }""")
 (resources / "sampling.js").write_text("\n".join(analysis))
 (resources / "shared.js").write_text("\n".join(shared))
-desc = dict(name="Scott Rogers: Recast", description="Recast phrase sampler and sequencer",
-            manufacturer="ScRg", type="aumu", subtype="Rcst", version=256, factoryFunction="RecastUnitFactory",
+desc = dict(name="Phosphor Studios: Recast", description="Recast phrase sampler and sequencer",
+            manufacturer="ScRg", type="aumu", subtype="Rcst", version=257, factoryFunction="RecastUnitFactory",
             sandboxSafe=True)
-info = dict(CFBundleIdentifier="music.scottrogers.recast.instrument", CFBundleExecutable="Recast",
-            CFBundleName="Recast", CFBundlePackageType="BNDL", CFBundleVersion="1", CFBundleShortVersionString="0.1.0",
+info = dict(CFBundleIdentifier="music.phosphorstudios.recast.instrument", CFBundleExecutable="Recast",
+            CFBundleName="Recast", CFBundlePackageType="BNDL", CFBundleVersion="2", CFBundleShortVersionString="0.1.1",
             LSMinimumSystemVersion="14.0", AudioComponents=[desc])
 (bundle / "Contents/Info.plist").write_bytes(plistlib.dumps(info))
 flags = ["-std=c++23", "-O2", "-mmacosx-version-min=14.0", "-fvisibility=hidden",

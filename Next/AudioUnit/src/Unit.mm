@@ -86,7 +86,7 @@ public:
             if(id==kAudioUnitProperty_CocoaUI){
                 auto *ui=static_cast<AudioUnitCocoaViewInfo*>(data);
                 ui->mCocoaAUViewBundleLocation=(CFURLRef)CFBridgingRetain([NSBundle bundleForClass:RCViewFactoryClass()].bundleURL);
-                ui->mCocoaAUViewClass[0]=(CFStringRef)CFRetain(CFSTR("ScottRecastViewFactory"));return noErr;
+                ui->mCocoaAUViewClass[0]=(CFStringRef)CFRetain(CFSTR("PhosphorRecastViewFactory"));return noErr;
             }
             if(id==RCMeters){[model status:(RCStatus*)data];return noErr;}
             if(id==RCCommand){*(UInt8*)data=0;return noErr;}
