@@ -3,8 +3,8 @@ on: [push, pull_request]
 permissions:
   contents: read
 jobs:
-  test-and-build:
-    runs-on: ubuntu-latest
+  instruments:
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -14,8 +14,4 @@ jobs:
         with:
           python-version: '3.12'
       - run: npm test
-      - run: python3 tools/build.py --zip
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Recast
-          path: dist/Recast-*.zip
+      - run: python3 Next/AudioUnit/build.py
